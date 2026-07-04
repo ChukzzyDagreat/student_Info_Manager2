@@ -35,11 +35,8 @@ class StudentManager {
   }
   seed() {
     const data = [
-      ['Adaeze','Nwosu','2022/CS/0001','Computer Science','200L',4.78,'Female','ada@uni.edu.ng'],
-      ['Tunde','Adesanya','2021/EE/0023','Electrical Engineering','300L',3.92,'Male','tunde@uni.edu.ng'],
-      ['Ngozi','Okafor','2023/CS/0007','Computer Science','100L',4.20,'Female','ngozi@uni.edu.ng'],
-      ['Emeka','Chukwu','2020/ME/0045','Mechanical Engineering','400L',2.85,'Male','emeka@uni.edu.ng'],
-      ['Fatima','Bello','2022/LAW/0011','Law','200L',4.50,'Female','fatima@uni.edu.ng'],
+      ['firstName','lastName','example/25/26/something','Computer Science','200L',4.78,'Female','ada@uni.edu.ng'],
+
     ];
     data.forEach(d => this.add(...d));
   }
